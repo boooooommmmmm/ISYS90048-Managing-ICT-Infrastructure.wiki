@@ -26,6 +26,7 @@
 * Pressure for more sustainable enterprises and work styles - Sustainability: environmental, social/cultural & financial - more requirement
 <br />
 <br />
+
 * Need for agile ICT architectural design and deployment
 –Use of meta management of ICT/Enterprise architectures, through design specification and monitoring systems
 * Increasing pervasive presence of the Internet of Things and the Device Mesh
