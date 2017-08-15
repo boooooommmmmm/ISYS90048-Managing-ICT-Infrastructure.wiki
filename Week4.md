@@ -5,7 +5,9 @@ All frameworks are similar, focus on different area, have lots of overlap.
 * 
 
 balance
+
 cost and quality
+
 stable and responsiveness => IT change quickly
 
 
