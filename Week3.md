@@ -13,6 +13,7 @@ Lulu is so cute today!
 ## Standards
 
 <br />
+
 * An industry standard refers to a set of specifications to which all elements of products, processes and designs under its realm must conform
 * Enables effective coordination => 
 * Enable agreement to reach the solutions
@@ -95,5 +96,78 @@ ISO27001/2 IT security standards
 2. Semantic interoperability => computer system to exchange data
 3. Technical interoperability => Deals with communication protocols, data exchange and message passing among application systems
 <br />
+<br /><br />
+<hr><hr><hr>
+ISYS90048_03b
+<hr><hr><hr>
+<br /><br />
+
+## ICT governance frameworks
+
+
+
+
+<br /><br />
+<hr><hr><hr>
+ISYS90048_04
+<hr><hr><hr>
+<br /><br />
+
+## COBIT 5
+
+COBIT is a framework and supporting tool set that allows managers to bridge the gap with respect to control requirements, technical issues and business risks, and communicate that level of control to shareholders
+
+clear policies and good practice for IT control through enterprises
+
+Extended serve: providing maturity models, critical success factors, key goal indicators, and key performance indicators
+
+### Key principles
+
+1. Meet stakeholders’ needs
+2. Cover the enterprise from end-to-end
+3. Apply a single integrated framework across the whole enterprise
+4. Enable a holistic approach to ICT governance
+5. Separate ICT Governance from Management
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
+<br /><br />
 <br />
 ### API: let two software talk with each other.
