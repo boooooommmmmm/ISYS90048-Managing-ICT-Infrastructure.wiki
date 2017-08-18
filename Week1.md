@@ -56,3 +56,12 @@
 * Improved accuracy – ensuring information on data centre inventory and configuration is accurate, timely, and complete, and that all compliance requirements are continuously met
 * Improved access protection – restricting information and system availability to only authorised personnel with essential business needs for access
 * Improved availability – keeping business processes operational by ensuring the continuous and optimal operation of systems, applications, and environmental conditions
+
+
+<br>
+<br>
+<br>
+
+<hr>
+
+END
