@@ -165,7 +165,7 @@ ISYS90048_04
 
 * Framework: a particular set of beliefs, ideas, or rules referred to in order to solve problems within a specific realm.
 * Scope
-* Ontology: 存在论 -> definition of the key concepts in the scope, and the relationships between those concepts.
+* Ontology: 形而上学 -> definition of the key concepts in the scope, and the relationships between those concepts.
 * Body of Knowledge
 * Methodology
 * Standards
@@ -194,6 +194,7 @@ ISYS90048_04
 <br />
 <br />
 <br />
+
 ## COBIT 5
 
 COBIT (Control Objectives for Information and Related Technologies)
@@ -213,47 +214,38 @@ Extended serve: providing maturity models, critical success factors, key goal in
 5. Separate ICT Governance from Management
 <br /><br />
 <br /><br />
+
+## ITIL
+
+ITIL is focused on Service Delivery and Service Level Management.
+
+Five stages loop: Service Strtegy -> Service Design -> Service Transition -> Service Operation -> Continual Service Improvement -> Service Strtegy 
+
+Total 26 processes
+
 <br /><br />
 <br /><br />
+
+<hr>
+
 <br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
-<br /><br />
+
+## Limiations of ICT frameworks
+
+* Largely based on industry input, not academic theory or critically assessed practice
+* Limited ontologies
+* Typically contain only references to components of the body of knowledge and relevant methodologies.
+* Full content publications are only available commercially.
+* Courses are not free.
+* Many ICT frameworks with varying levels of overlap
+* Aligned with ICT professional bodies or government agencies.
+
 <br /><br />
 <br /><br />
 <br /><br />
 <br /><br />
 <br />
-### API: let two software talk with each other.
+
 
 <hr>
 END
