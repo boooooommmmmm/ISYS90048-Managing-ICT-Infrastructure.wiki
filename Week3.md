@@ -19,11 +19,21 @@ Lulu is so cute today!
 * Enable agreement to reach the solutions
 <br />
 
+###What are standards?
+
+* Measure of quality
+* Address the needs for interconnection and interoperability.
+* Ensure the safety and reliability
+* For protecting user and business interests and in support of government policies.
+* ================
+* **Safely, efficiently, reliably.**
+
+
 ### Standardisation process
 
 1. Market driven choice => developers propose => market player choose => enhance or modify
 2. Formal standards => The specifications of the standard are derived by a recognised standards body => ISO
-3. Regulatory standards => These standards are developed and ratified by government agencies and a enforced through regulations. => public safety or large economies => national economic strategy
+3. Regulatory standards => These standards are developed and ratified by government agencies and an enforced through regulations. => public safety or large economies => national economic strategy
 
 <br />
 <br />
@@ -34,9 +44,10 @@ Lulu is so cute today!
 * Greater market efficiency and hence market expansion
 * Hence trade
 * Reduce barriers to new developers/new market entrants
-* diffusion of new technologies and foster innovation
+* diffusion of new technologies and foster **innovation** 
 * Reduce market risk and generate better returns
 * Enhance **interoperability **between products and processes
+* Customer confidence
 
 
 <br />
@@ -62,11 +73,17 @@ Lulu is so cute today!
 
 <br />
 
+
+
 ********
 
 ISO9000 => Quality managemnet stands
 
 ISO27001/2 IT security standards
+
+ISO1400 Environmental
+
+ISO2700 Security
 
 <br />
 <br />
@@ -77,6 +94,9 @@ ISO27001/2 IT security standards
 
 **Definition**: An **Interoperability Framework ** is a set of standards and guidelines that describe the way in which systems and organisations have agreed, or should agree, to interact with each other
 
+
+
+
 ### Principles
 
 * Accessibility
@@ -85,7 +105,7 @@ ISO27001/2 IT security standards
 * Privacy
 * Open satandards
 * Open source
-* Interfaces
+* Interfaces: Multilateral: Many to many; Bilateral: One to one
 * Multilateral solution
 
 <br />
@@ -102,7 +122,7 @@ ISYS90048_03b
 <hr><hr><hr>
 <br /><br />
 
-## ICT governance frameworks
+
 
 
 
@@ -112,8 +132,71 @@ ISYS90048_03b
 ISYS90048_04
 <hr><hr><hr>
 <br /><br />
+# ICT governance frameworks
+<br />
+<br />
 
+## Definiation
+
+* Corporate governance is the rules, practices and processes by which an organisation is managed, directed and controlled.
+* ICT Governance is a subset of Corporate Governance, focused on ICT system.
+
+### Why using governance
+
+* Increase management awareness of ICT related risks
+* Focus on ICT cost
+* Improve the management and control of ICT activities
+* ICT governance -> who makes decisions; management -> making and implementing the decisions.
+
+### An effective ICT governance need make sure following questions:
+
+* What decisions much be made
+* Who should make these decisions
+* How are they made and monitored
+
+<br />
+<br />
+<br />
+**ITIL: IT focussed controls; COBIT: Business-IT alignment focused controls**
+<br />
+
+<br />
+### Structure of ICT Frameworks
+
+* Framework: a particular set of beliefs, ideas, or rules referred to in order to solve problems within a specific realm.
+* Scope
+* Ontology: 存在论 -> definition of the key concepts in the scope, and the relationships between those concepts.
+* Body of Knowledge
+* Methodology
+* Standards
+* Measure
+* Continuous Improvement
+
+<br />
+<br /> 
+
+### Good and bad using ICT governance
+
+* Executive buy-in is essential
+* Develop structures first
+* Develop processes next
+* Don’t start from scratch 草稿
+* Alignment of business and ICT
+* Communicate, communicate, communicate
+* Governance is separated from management
+* =================
+* Poor ICT governance can put the oranisation's bussiness value at risk
+* Not in place
+* Unplaned systems, complex systems
+* impact in customer expericence
+
+<br />
+<br />
+<br />
+<br />
 ## COBIT 5
+
+COBIT (Control Objectives for Information and Related Technologies)
 
 COBIT is a framework and supporting tool set that allows managers to bridge the gap with respect to control requirements, technical issues and business risks, and communicate that level of control to shareholders
 
@@ -171,3 +254,6 @@ Extended serve: providing maturity models, critical success factors, key goal in
 <br /><br />
 <br />
 ### API: let two software talk with each other.
+
+<hr>
+END
